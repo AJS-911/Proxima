@@ -102,7 +102,7 @@ dev = [
     
     # Code quality
     "black>=23.0.0",
-    "ruff>=0.1.0",
+    "ruff>=0.15.10",
     "mypy>=1.7.0",
     
     # Type stubs
