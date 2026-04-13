@@ -57,7 +57,7 @@ dependencies = [
     "structlog>=23.2.0",
     
     # Async support
-    "anyio>=4.0.0",
+    "anyio>=4.13.0",
     
     # Monitoring
     "psutil>=5.9.0",
